@@ -1,0 +1,3 @@
+# Design challenge of a broadband linear PA
+
+In HAM radio, a broadband linear PA covering all HF frequency is highly desired. A Power amplifier is the most crucial stage for HF communication. There are quite a few application notes from NXP/Freescale describing ways of systematically design the PA, and they are super useful. My design is based on AN593. Unfortunately, due to lack of commercial interest, HF PA chip seems no the concern for chip vendors nowadays, after searching quite some time on mouser and digikey, the most ready to use MOSFET is MRF101 from NXP. 
